@@ -12,10 +12,10 @@ $base-font-weight:      $type-normal;
 
 $header-font-family:    $proxima-font-family;
 $header-font-weight:    $type-extra-bold;
+$header-line-height:    1.4;
 
 h1, h2, h3, h4, h5, h6 {
-  // font-family: $header-font-family;
-  // font-weight: $header-font-weight;
-  font-family: "proxima-nova", sans-serif;
-  font-weight: 800;
+  font-family: $header-font-family;
+  font-weight: $header-font-weight;
+  line-height: $header-line-height;
 }
