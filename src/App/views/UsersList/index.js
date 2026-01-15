@@ -1,38 +1,28 @@
-import React from 'react';
-import Actions from 'App/state/actions.js';
-import { connect } from 'react-redux';
+// Primitive data type JS (bbnnssu) Boolean, Bigint, Number, Null, symbol, string, undefined
+let a = null;
+let b = 597;
+let c = true;
+let d = BigInt("657");
+let e = "harry";
+let f = Symbol("I am i nice symbol")
+let g = undefined;
+let h = true;
+let i = false;
 
-class UsersList extends React.Component {
-  constructor(props) {
-    super(props);
-  }
-  componentDidMount () {
+console.log(a, b, c, d, e, f, g)
+console.log(typeof d)
 
-    const { dispatch } = this.props;
+// object in js Non primitive data type
+// 1. Arrays
+let arr = [1, 2, "harry", null, true, BigInt("456")];
+console.log(arr);
+console.log(typeof arr);
 
-    dispatch({type: 'FETCH_USERS_REQUESTED'});
-  }
-  render () {
-    const { users } = this.props;
-    return (
-      <div className="container">
-        <h1>Users List</h1>
-        <div className="users-list">
-          <ul className="list-group">
-            { users.map((user, i) => {
-              return <li key={ i } className="list-group-item">{ user.name }</li>;
-            }) }
-          </ul>
-        </div>
-      </div>
-    );
-  }
-};
-
-function mapStateToProps(state) {
-	return { 
-    users: state.users
-  };
+// 2. Object Literals
+const item = {
+   "Harry": true,
+   "subh": 19,
+   "sahil": false,
+   "Rahul": undefined,
 }
-
-export default connect(mapStateToProps)(UsersList);
+console.log(item["Harry"]);
